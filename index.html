@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Marry Me?</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Roboto:wght@300&display=swap" rel="stylesheet">
+    <!-- Confetti library for romantic effect -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <div class="hearts" id="hearts-container">
+        <!-- Hearts will be generated dynamically for full screen coverage -->
+    </div>
+    <div class="container">
+        <h1>Hey ['FIZBA'],</h1>
+        <p class="message">From the moment we met, you've filled my life with love and joy. I can't imagine my future without you. You are my everything, my love, my best friend. Will you make me the happiest person in the world?</p>
+        <!-- Changed to video tag for proper video display -->
+        <video src="milkmocha.mp4" alt="Us together" class="photo" controls autoplay muted loop></video>
+        <p class="question">Will you be my Girlfriend?</p>
+        <div class="buttons">
+            <button id="yes">Yes! 💍</button>
+            <button id="no">No</button>
+        </div>
+        <div id="success" class="hidden">
+            <p class="success-message">Yay! I love you forever! 💕 Let's create beautiful memories together!</p>
+        </div>
+    </div>
+    <div id="bye-message" class="hidden">
+        <p>Bye! Come back soon! 💔</p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html> 
